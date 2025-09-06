@@ -1,0 +1,81 @@
+/* Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+}
+
+body {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg, #2575fc, #6a11cb);
+}
+
+/* Card Design */
+.card {
+width: 350px;
+background: #fff;
+border-radius: 20px;
+padding: 30px 20px;
+text-align: center;
+box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+transform: scale(1.05);
+}
+
+/* Profile Image */
+.profile-img img {
+width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #2575fc;
+  margin-bottom: 15px;
+}
+
+/* Name and Role */
+.name {
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+}
+
+.role {
+  font-size: 16px;
+  color: #666;
+  margin: 5px 0 15px;
+}
+
+/* Contact Info */
+.email, .phone {
+  font-size: 15px;
+  margin: 5px 0;
+  color: #333;
+}
+
+/* Social Links */
+.socials {
+  margin-top: 15px;
+}
+
+.socials a {
+  display: inline-block;
+  margin: 5px 10px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  background: #2575fc;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: #6a11cb;
+  transform: scale(1.05);
+}
